@@ -1,0 +1,52 @@
+{
+  "app": {
+    "title": "ContinueFocusPomodoro"
+  },
+  "modes": {
+    "focus": "Focus",
+    "shortBreak": "Short Break",
+    "longBreak": "Long Break"
+  },
+  "timer": {
+    "start": "Start",
+    "pause": "Pause",
+    "reset": "Reset",
+    "skip": "Skip",
+    "doubleClickEdit": "Double-click to edit"
+  },
+  "config": {
+    "title": "Session Configuration",
+    "focusTime": "Focus Time",
+    "shortBreakTime": "Short Break",
+    "longBreakTime": "Long Break",
+    "sessionsBeforeLongBreak": "Sessions before long break",
+    "minutes": "min",
+    "save": "Save",
+    "cancel": "Cancel",
+    "templates": "Templates",
+    "createTemplate": "Create Template",
+    "editTemplate": "Edit Template",
+    "deleteTemplate": "Delete",
+    "templateName": "Template Name",
+    "setAsDefault": "Set as Default",
+    "noTemplates": "No templates yet"
+  },
+  "history": {
+    "title": "History",
+    "date": "Date",
+    "duration": "Duration",
+    "sessions": "Sessions",
+    "noHistory": "No sessions recorded yet",
+    "clearHistory": "Clear History",
+    "totalFocusTime": "Total Focus Time",
+    "totalSessions": "Total Sessions"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "language": {
+    "en": "English",
+    "zh": "中文"
+  }
+}
